@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: rag-mcp-service
+  namespace: rag-mcp-service-system
+spec:
+  selector:
+    app.kubernetes.io/name: rag-mcp-service
+  ports:
+    - name: api
+      port: 8000
+      targetPort: api

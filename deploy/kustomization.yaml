@@ -1,0 +1,7 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - extra-resources/rag-mcp-service-system.Namespace.yaml
+  - resources/rag-mcp-service.rag-mcp-service-system.Deployment.yaml
+  - resources/rag-mcp-service.rag-mcp-service-system.Service.yaml
